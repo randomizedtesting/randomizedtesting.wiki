@@ -15,6 +15,7 @@ at the
 
 ## Links
 
+* [Video introduction to Randomized Testing](http://vimeo.com/32087114)
 * [Sources (github)](https://github.com/randomizedtesting/)
 * [Changelog](https://raw.githubusercontent.com/randomizedtesting/randomizedtesting/master/CHANGES.txt)
 * [Bug tracker](https://github.com/randomizedtesting/randomizedtesting/issues)
