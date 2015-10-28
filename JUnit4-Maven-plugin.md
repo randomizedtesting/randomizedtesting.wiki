@@ -1,0 +1,3 @@
+The Maven plugin (adapter) for running [[JUnit4 ANT Task]]. This plugin can be thought of as a replacement of the default Maven's Surefire plugin (and Failsafe for running ITs). Note that the project has to disable Surefire to replace it with JUnit4.
+
+An example of configuring the plugin is [in the source code](https://github.com/randomizedtesting/randomizedtesting/blob/master/junit4-maven-plugin-tests/src/it/02-config-inheritance/pom.xml).
