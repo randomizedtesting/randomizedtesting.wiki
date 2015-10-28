@@ -7,7 +7,7 @@
 The project contains several subprojects. These are:
 
 * [[randomized-runner]]: JUnit test runner with support for pseudo-randomness (and other stuff).
-* [[junit4-ant]]: Apache ANT task for running JUnit tests (and randomizing stuff).
+* [[JUnit4 Ant task]]: Apache ANT task for running JUnit tests (and randomizing stuff).
 * [[junit4-maven-plugin]]: Maven plugin (a wrapper for the junit4-ant task).
 
 ## Releases
