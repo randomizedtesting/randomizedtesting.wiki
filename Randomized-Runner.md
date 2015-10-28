@@ -1,6 +1,3 @@
-
-# Randomized Runner
-
 RandomizedRunner is a JUnit runner, so it is capable of running @Test-annotated test cases. It
 respects regular lifecycle hooks such as @Before, @After, @BeforeClass or @AfterClass, but it
 also adds the following:
