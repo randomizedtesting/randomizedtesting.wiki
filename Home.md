@@ -1,5 +1,9 @@
 ## About RandomizedTesting
 
+* [[Core Concepts]]: What is randomized testing?
+
+## Project layout
+
 The project contains several subprojects. These are:
 
 * [[randomized-runner]]: JUnit test runner with support for pseudo-randomness (and other stuff).
