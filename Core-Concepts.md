@@ -1,6 +1,6 @@
 # What is tests randomization?
 
-The main idea is this: a test case that runs in an exactly identical way every
+The main idea is this: a test case that runs in an exactly identical way every time
 it is run only covers that single execution path. Such tests are very good for verifying
 if any changes of behavior have happened when new code has been introduced (regression testing) 
 or to assert on corner cases. These "fixed" tests do not bring any new insight into how the program
